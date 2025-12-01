@@ -1,0 +1,8 @@
+node_modules
+.git
+.vscode
+*.local
+setup-*.sh
+*.md
+!README.md
+

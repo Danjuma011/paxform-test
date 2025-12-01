@@ -1,0 +1,18 @@
+MANUAL STEPS TO ADD TO /etc/hosts:
+
+1. Open Terminal and run:
+   sudo nano /etc/hosts
+
+2. Add these lines at the end of the file:
+   127.0.0.1 forms.localhost
+   127.0.0.1 digest.localhost
+   127.0.0.1 form.localhost
+
+3. Save: Press Ctrl+O, then Enter, then Ctrl+X
+
+4. Flush DNS:
+   sudo dscacheutil -flushcache
+   sudo killall -HUP mDNSResponder
+
+5. Test:
+   ping -c 1 forms.localhost

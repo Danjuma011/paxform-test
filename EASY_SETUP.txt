@@ -1,0 +1,11 @@
+STEP 1: Press Ctrl+C to cancel the stuck command
+
+STEP 2: Run this simpler command:
+
+./simple-setup.sh
+
+Or use the original script:
+./setup-hosts.sh
+
+Both will ask for your password and do everything automatically!
+
